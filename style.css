@@ -615,3 +615,47 @@
     .stats-row { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
     .form-row { grid-template-columns: 1fr; }
   }
+
+  @media (max-width: 992px) {
+    .power-grid {
+      grid-template-columns: 1fr; /* Stack cards vertically */
+      gap: 1.5rem; /* Add spacing between cards */
+      padding: 0 1.5rem;
+    }
+
+    .power-card {
+      aspect-ratio: 16/9; /* Make cards wider/shorter for mobile scrolling */
+      height: auto;
+      min-height: 350px;
+    }
+
+    /* Force content to be visible on mobile since there is no hover */
+    .power-card-desc, 
+    .power-card-link {
+      opacity: 1 !important;
+      transform: translateY(0) !important;
+    }
+
+    .power-card-title {
+      font-size: 1.5rem; /* Slightly smaller text for mobile screens */
+    }
+
+    .power-card-icon {
+      top: 1.5rem;
+      left: 1.5rem;
+      width: 50px;
+      height: 50px;
+      font-size: 1.3rem;
+    }
+
+    .power-card-content {
+      padding: 1.5rem;
+    }
+  }
+
+  /* Extra small screens (Phones) */
+  @media (max-width: 480px) {
+    .power-card {
+      aspect-ratio: 1/1; /* Square cards on very small phones */
+    }
+  }
