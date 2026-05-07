@@ -619,14 +619,24 @@
   @media (max-width: 992px) {
     .power-grid {
       grid-template-columns: 1fr; /* Stack cards vertically */
-      gap: 1.5rem; /* Add spacing between cards */
-      padding: 0 1.5rem;
+      gap: 2rem; /* Add spacing between cards */
+      justify-items: center;
+      padding: 0 20px;
+    }
+
+     #power-three {
+      /* Ensures the section itself doesn't have restrictive horizontal padding */
+      padding-left: 0;
+      padding-right: 0;
     }
 
     .power-card {
-      aspect-ratio: 16/9; /* Make cards wider/shorter for mobile scrolling */
+      width: 100%;
+      max-width: 500px;
+      margin: 0 auto;
+      /* aspect-ratio: 16/9;
       height: auto;
-      min-height: 350px;
+      min-height: 350px; */
     }
 
     /* Force content to be visible on mobile since there is no hover */
